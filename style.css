@@ -1,0 +1,94 @@
+/* style.css */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #6aa8e7;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #888484;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: -4px -4px 5px 5px #656667 inset;
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 1rem;
+    color: #f5f1f1;
+}
+
+label {
+    display: block;
+    margin: 1.5rem;
+    font-weight: bold;
+    color: aliceblue;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 1rem;
+    width: 350px;
+}
+
+input[type="date"] {
+    width: 100%;
+    padding: 0.75rem;
+    padding-right: 2.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+button {
+    background-color: #e8edf1;
+    color: rgb(48, 45, 45);
+    border: none;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #005fa3;
+    color: lch(98.27% 0.01 296.81);
+}
+
+.output {
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    color: #fafafa;
+    min-height: 2rem;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    .container {
+        padding: 1.5rem;
+    }
+    input[type="date"],
+    button {
+        font-size: 1rem;
+    }
+}
